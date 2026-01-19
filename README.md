@@ -1,7 +1,5 @@
 # OptiFlow - An Open-source image optimization platform
 
-![Landing Page](https://media-bucket-project.s3.ap-south-1.amazonaws.com/1.png)
-
 OptiFlow is a serverless cloud application built with NextJS, React 18, TypeScript, Prisma, and various AWS services. It provides a frontend interface for seamless user interaction and leverages serverless architecture to handle backend processes efficiently. This repository contains the codebase for the frontend implementation of the application.
 
 ## Features
