@@ -112,8 +112,4 @@ For any inquiries or feedback, please [contact me](mailto:man-in-deep@gmail.com)
 
 ---
 
-**Note:** Make sure to:
-1. Replace the GitHub repository URL with your actual repository URL
-2. Update the email address in the contact section
-3. Create the new repository on GitHub with the name "OptiFlow"
-4. Update the folder name in the installation instructions if needed
+
